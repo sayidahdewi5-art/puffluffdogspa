@@ -5,21 +5,18 @@
     <title>Puffluff Dog Spa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <body>
 
 <header>
     <h1>🐾 Puffluff Dog Spa</h1>
-
     <h1 style="font-size:40px;">
-        Stress-Free Grooming at Your Doorstep 🐶✨
-    </h1>
+    Stress-Free Grooming at Your Doorstep 🐶✨
+</h1>
 
-    <p style="margin-top:10px;color:#777;">
-        No cages. No waiting. Just happy dogs 💖
-    </p>
-
+<p style="margin-top:10px;color:#777;">
+    No cages. No waiting. Just happy dogs 💖
+</p>
     <nav>
         <a href="index.php">Home</a>
         <a href="layanan.php">Services</a>
@@ -36,13 +33,12 @@
         <p>Clean • Safe • Stress-Free for Your Beloved Dog</p>
 
         <p style="margin-top:10px;font-size:14px;color:#888;">
-            Trusted by happy dog owners 🐶💖
-        </p>
+        Trusted by happy dog owners 🐶💖
+    </p>
 
         <div class="buttons">
             <a href="booking.php" class="btn primary">Book Appointment</a>
-
-            <a href="sms:61488818374?body=Hello Puffluff, I want to book a grooming service" class="btn secondary">
+            <a href="sms:08123456789?body=Hello Puffluff, I want to book a grooming service" class="btn secondary">
                 Contact via SMS
             </a>
         </div>
@@ -72,10 +68,8 @@
 
     <div class="service-card fade-up">
 </section>
-
 <footer>
     <p>© 2026 Puffluff Dog Spa. All rights reserved.</p>
-    <p>📱 SMS: 61488818374</p>
 </footer>
 
 </body>
